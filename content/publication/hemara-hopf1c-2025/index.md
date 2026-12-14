@@ -1,5 +1,5 @@
 ---
-title: Genomic biosurveillance of the kiwifruit pathogen Pseudomonas syringae pv. actinidiae biovar 3 reveals adaptation to selective pressures in New Zealand orchards
+title: Genomic biosurveillance of the kiwifruit pathogen Psa3 reveals adaptation to selective pressures in New Zealand orchards
 authors:
   - admin
   - Stephen Hoyte
