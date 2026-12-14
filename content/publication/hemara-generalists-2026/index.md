@@ -6,9 +6,9 @@ authors:
   - Ivan Oresnik
   - George diCenzo
   - Terrence Bell
-date: '2026-12-12'
-publishDate: '2026-12-12T04:11:55.793852Z'
-#doi:
+date: '2026-12-08'
+publishDate: '2026-12-08T04:11:55.793852Z'
+doi: 10.64898/2026.12.07.771997
 publication_types:
 - manuscript
 publication: '*bioRxiv*'
@@ -18,7 +18,7 @@ tags:
 - Microbial inoculants
 - Soil microbiology
 featured: true
-#links:
-#- name: URL
-#  url:
+links:
+- name: URL
+  url: https://www.biorxiv.org/content/10.64898/2026.12.07.771997v1.full
 ---
